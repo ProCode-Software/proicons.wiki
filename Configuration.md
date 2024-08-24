@@ -20,12 +20,15 @@ Apply strokes to filled SVG elements, such as circles, by the provided amount wi
 
 For example, if `strokeWidth` is set to `2`, filled SVG elements will have an additional `0.5`px stroke
 
-/** Defaults to `round` */
-strokeCaps: 'round' | 'square' | 'butt',
-/** Defaults to `round` */
-strokeJoin: 'round' | 'miter' | 'bevel',
-/** Determines the corner radius of SVG elements. Does not apply to all rounded elements. */
-cornerRadius: number,
+### `strokeCaps`: `round` | `square` | `butt`
+Defaults to `round`
+
+### `strokeJoin`: `round` | `miter` | `bevel`
+Defaults to `round`
+
+### `cornerRadius`: number
+Determines the corner radius of SVG elements. Does not apply to all rounded elements.
+
 /** The attribute name that is checked for when converting elements to icons. Defaults to `proicon`. */
 attributeName: string,
 /** Determines whether to overwrite elements when converting to icons. Setting this to `auto` will overwrite only if the element does not have any children. Defaults to `auto`. */
