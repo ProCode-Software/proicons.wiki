@@ -1,5 +1,3 @@
-# HTML ProIcons API
-
 ProIcons are designed to be easy to use inside of HTML. Similar to [Feather Icons](https://github.com/feathericons/feather), ProIcons can be inserted through elements with a `proicon` attribute.
 
 To insert an `Add` icon inside HTML:
@@ -22,7 +20,7 @@ The easiest way to install ProIcons is via a CDN provider such as [UNPKG](https:
 
 ### Method 2: Install locally
 
-If you want to use ProIcons locally, you can also install ProIcons via NPM.
+If you want to use ProIcons locally, you can also install ProIcons via [NPM](https://npmjs.com/package/proicons).
 
 ```
 npm install proicons
@@ -46,7 +44,8 @@ To insert an `Add` icon inside HTML:
 <i proicon="add"></icon>
 ```
 
-> [!TIP] The `i` element isn't mandatory, though the `proicon` attribute is, unless you customize the configuration.
+> [!TIP]
+> The `i` element isn't mandatory, though the `proicon` attribute is, unless you customize the configuration.
 
 Next, add a script to replace these elements.
 
@@ -56,7 +55,7 @@ Next, add a script to replace these elements.
 </script>
 ```
 
-`proicons.replace()` replaces every element with a `proicon` attribute with their respective icon.
+`proicons.replace()` replaces every element with a `proicon` attribute with their respective icon. It will replace the actual element (in the case shown above `i`) if it doesn't have children, or it will insert the icon inside it as the first element.
 
 ## Attributes
 
@@ -104,3 +103,8 @@ All of the available HTML attributes are shown below:
         <td>Determines whether to add additional strokes to filled SVG elements.</td>
     </tr>
 </table>
+
+## See also
+- [ProIcons Configuration](./Configuration.md)
+- [JavaScript ProIcons API](./JavaScript-ProIcons-API.md)
+- [NPM Package](https://npmjs.com/package/proicons)
