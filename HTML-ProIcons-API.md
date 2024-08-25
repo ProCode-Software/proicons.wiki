@@ -45,7 +45,7 @@ To insert an `Add` icon inside HTML:
 ```
 
 > [!TIP]
-> The `i` element isn't mandatory, though the `proicon` attribute is, unless you [customize](./Configuration.md) the configuration.
+> The `i` element isn't mandatory, though the `proicon` attribute is, unless you [customize](./Configuration) the configuration.
 
 Next, add a script to replace these elements.
 
