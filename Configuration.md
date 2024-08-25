@@ -1,4 +1,4 @@
-A configuration can be used to customize the [`proicons.replace()`](./JavaScript-ProIcons-API.md#proiconsreplacerootelm-element-config-proiconreplaceconfig-void) method.
+A configuration can be used to customize the [`proicons.replace()`](./JavaScript-ProIcons-API#proiconsreplacerootelm-element-config-proiconreplaceconfig-void) method.
 To use a configuration, pass the configuration as the second argument when calling `proicons.replace()`.
 
 ```javascript
@@ -37,3 +37,7 @@ Determines whether to overwrite elements when converting to icons. Setting this 
 
 ### `useAttributes`: false
 Determines whether to apply existing HTML attributes such as styles to the converted SVGs. Defaults to `true`
+
+## See also
+-   [JavaScript ProIcons API](./JavaScript-ProIcons-API)
+-   [HTML Attributes](./HTML-ProIcons-API#attributes)
