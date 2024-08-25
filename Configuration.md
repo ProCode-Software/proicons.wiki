@@ -39,6 +39,6 @@ Determines whether to overwrite elements when converting to icons. Setting this 
 Determines whether to apply existing HTML attributes such as styles to the converted SVGs. Defaults to `true`
 
 ## See also
--   [proicons.replace()](./JavaScript-ProIcons-API#proicons-replace)
+-   [proicons.replace()](./JavaScript-ProIcons-API#proiconsreplacerootelm-element-config-proiconreplaceconfig-void)
 -   [JavaScript ProIcons API](./JavaScript-ProIcons-API)
 -   [HTML Attributes](./HTML-ProIcons-API#attributes)
