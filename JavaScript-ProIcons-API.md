@@ -1,4 +1,4 @@
-Along with the [HTML API](./HTML-ProIcons-API.md), ProIcons can also be accessed though JavaScript with not much extra work needed. To add an icon, such as `Add`:
+Along with the [HTML API](./HTML-ProIcons-API), ProIcons can also be accessed though JavaScript with not much extra work needed. To add an icon, such as `Add`:
 
 ```javascript
 proicons.icons.add;
@@ -59,7 +59,7 @@ Converts all elements with the `proicon` attribute (can set to your own using `c
 
 The element to search inside for children with the `proicon` attribute. Defaults to `document.body`.
 
-#### `config`: [ProIconReplaceConfig](./Configuration.md) (optional)
+#### `config`: [ProIconReplaceConfig](./Configuration) (optional)
 
 An optional configuration to customise the behaviour of the replace method
 
@@ -187,10 +187,10 @@ An array of the icon's tags.
 
 ### Interface `ProIconReplaceConfig`
 
-See [Configuration](./Configuration.md)
+See [Configuration](./Configuration)
 
 ## See also
 
--   [ProIcons Configuration](./Configuration.md)
--   [HTML ProIcon API](./HTML-ProIcons-API.md)
+-   [ProIcons Configuration](./Configuration)
+-   [HTML ProIcon API](./HTML-ProIcons-API)
 -   [NPM Package](https://npmjs.com/package/proicons)
