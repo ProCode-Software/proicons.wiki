@@ -45,7 +45,7 @@ To insert an `Add` icon inside HTML:
 ```
 
 > [!TIP]
-> The `i` element isn't mandatory, though the `proicon` attribute is, unless you customize the configuration.
+> The `i` element isn't mandatory, though the `proicon` attribute is, unless you [customize](./Configuration.md) the configuration.
 
 Next, add a script to replace these elements.
 
@@ -105,6 +105,6 @@ All of the available HTML attributes are shown below:
 </table>
 
 ## See also
-- [ProIcons Configuration](./Configuration.md)
-- [JavaScript ProIcons API](./JavaScript-ProIcons-API.md)
+- [ProIcons Configuration](./Configuration)
+- [JavaScript ProIcons API](./JavaScript-ProIcons-API)
 - [NPM Package](https://npmjs.com/package/proicons)
